@@ -37,17 +37,17 @@ CyberSentinel is a from-scratch implementation of **Adaptive Anomaly Detection w
 
 ```mermaid
 flowchart LR
-    A["CIC-IDS2017<br/>(Mon–Fri, 200K flows)"] --> B["Strided Temporal<br/>Sampling (40K / day)"]
-    B --> C["CN-Aware Split<br/>(83 -> 77 features)"]
+    A["CIC-IDS2017<br/>(Mon-Fri, 200K flows)"] --> B["Strided Temporal<br/>Sampling (40K / day)"]
+    B --> C["CN-Aware Split<br/>(83 to 77 features)"]
     C --> D["Monday Benign<br/>(40K flows)"]
-    C --> E["Tue–Fri Eval Stream<br/>(117.7K benign / 42.3K attack)"]
-    D --> F["RobustLogScaler<br/>(Inf cap · log1p · Median/IQR)"]
+    C --> E["Tue-Fri Eval Stream<br/>(117.7K benign / 42.3K attack)"]
+    D --> F["RobustLogScaler<br/>(Inf cap, log1p, Median/IQR)"]
     F --> G["AdaptiveECOS fit_stream<br/>(148 normal nodes, Top-25 L1)"]
-    F -. "frozen stats" .-> E
+    F -.->|frozen stats| E
     G --> H["Threshold Calibration<br/>(Monday p3.0, th = 0.6238)"]
     G --> I["Vectorized float32<br/>Scoring (20.54s)"]
     E --> I
-    H --> J["Evaluation & Exports<br/>(Results/ + Models/*.npz)"]
+    H --> J["Evaluation and Exports<br/>(Results/ + Models/*.npz)"]
     I --> J
 ```
 
