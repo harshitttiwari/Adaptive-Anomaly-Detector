@@ -1,0 +1,27 @@
+Label,Total,Flagged,Detection_Rate_%
+BENIGN,117742,4141,3.52
+DoS Hulk,12759,12442,97.52
+Portscan,11709,10427,89.05
+Infiltration - Portscan,7833,7808,99.68
+DDoS,7000,7000,100.0
+DoS GoldenEye,589,552,93.72
+FTP-Patator,515,515,100.0
+SSH-Patator,371,367,98.92
+DoS Slowloris,317,317,100.0
+DoS Slowhttptest - Attempted,275,48,17.45
+Botnet - Attempted,271,0,0.0
+Web Attack - Brute Force - Attempted,151,0,0.0
+DoS Slowloris - Attempted,146,134,91.78
+DoS Slowhttptest,137,136,99.27
+Web Attack - XSS - Attempted,72,1,1.39
+Botnet,47,31,65.96
+DoS Hulk - Attempted,36,7,19.44
+Web Attack - Brute Force,9,9,100.0
+DoS GoldenEye - Attempted,7,0,0.0
+Infiltration - Attempted,3,0,0.0
+SSH-Patator - Attempted,2,2,100.0
+Heartbleed,2,2,100.0
+Web Attack - SQL Injection - Attempted,2,0,0.0
+Web Attack - SQL Injection,2,0,0.0
+Web Attack - XSS,2,2,100.0
+Infiltration,1,1,100.0
